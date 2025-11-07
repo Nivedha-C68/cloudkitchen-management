@@ -1,0 +1,4 @@
+# Dependencies
+/backend/node_modules
+/cloud-kitchen-present/node_modules
+.env
